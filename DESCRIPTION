@@ -27,7 +27,6 @@ Suggests:
     openssl
 Remotes:
     coolbutuseless/cssparser,
-    coolbutuseless/minisvg,
-    pmur002/gggrid
+    coolbutuseless/minisvg
 Config/testthat/edition: 3
 VignetteBuilder: knitr
